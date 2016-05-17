@@ -2,6 +2,6 @@
 
 Please send an email to hello@webkadabra.com with the following info:
 
-The vulnerability
-Steps to reproduce it
-Possible solutions
+* The vulnerability
+* Steps to reproduce it
+* Possible solutions
